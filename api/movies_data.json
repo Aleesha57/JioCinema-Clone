@@ -1,0 +1,467 @@
+[
+    {
+        "name": "Inception",
+        "language": "English",
+        "genre": [
+            "Sci-Fi",
+            "Thriller"
+        ],
+        "featured": true,
+        "cast": [
+            "Leonardo DiCaprio",
+            "Joseph Gordon-Levitt",
+            "Elliot Page"
+        ],
+        "imageUrl": "https://m.media-amazon.com/images/I/71thFiIUSpL._AC_UF894,1000_QL80_.jpg",
+        "imdb": 8.8,
+        "runtime": 148,
+        "description": "A skilled thief is given a chance at redemption if he can successfully perform an almost impossible task: planting an idea inside someone's subconscious.",
+        "country": "USA",
+        "id": 1
+    },
+    {
+        "name": "Parasite",
+        "language": "Korean",
+        "genre": [
+            "Drama",
+            "Thriller"
+        ],
+        "featured": true,
+        "cast": [
+            "Song Kang-ho",
+            "Choi Woo-shik",
+            "Park So-dam"
+        ],
+        "imageUrl": "data:image/jpeg;base64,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",
+        "imdb": 8.6,
+        "runtime": 132,
+        "description": "A poor family schemes to become employed by a wealthy household and infiltrate their lives through deception and clever tricks.",
+        "country": "South Korea",
+        "id": 2
+    },
+    {
+        "name": "Spirited Away",
+        "language": "Japanese",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Fantasy"
+        ],
+        "featured": false,
+        "cast": [
+            "Rumi Hiiragi",
+            "Miyu Irino",
+            "Mari Natsuki"
+        ],
+        "imageUrl": "https://images-cdn.ubuy.co.in/633ff43ff6db4e59a7420611-yuttz-spirited-away-poster-japan-anime.jpg",
+        "imdb": 8.6,
+        "runtime": 125,
+        "description": "Chihiro, a sullen young girl, wanders into a mysterious world where she meets magical beings and learns to be brave and compassionate.",
+        "country": "Japan",
+        "id": 3
+    },
+    {
+        "name": "The Dark Knight",
+        "language": "English",
+        "genre": [
+            "Action",
+            "Crime",
+            "Drama"
+        ],
+        "featured": true,
+        "cast": [
+            "Christian Bale",
+            "Heath Ledger",
+            "Aaron Eckhart"
+        ],
+        "imageUrl": "https://i.pinimg.com/736x/56/4d/a7/564da7ff409f873d599262aa274d902a.jpg",
+        "imdb": 9.0,
+        "runtime": 152,
+        "description": "Batman faces his toughest challenge yet as he fights against the anarchist criminal mastermind, The Joker, who seeks to destroy Gotham City.",
+        "country": "USA",
+        "id": 4
+    },
+    {
+        "name": "La La Land",
+        "language": "English",
+        "genre": [
+            "Drama",
+            "Musical",
+            "Romance"
+        ],
+        "featured": false,
+        "cast": [
+            "Ryan Gosling",
+            "Emma Stone",
+            "John Legend"
+        ],
+        "imageUrl": "https://m.media-amazon.com/images/I/81j4bDPgXQL.jpg",
+        "imdb": 8.0,
+        "runtime": 128,
+        "description": "In Los Angeles, an aspiring actress and a dedicated jazz musician struggle to maintain their blossoming romance amid their professional aspirations.",
+        "country": "USA",
+        "id": 5
+    },
+    {
+        "name": "Coco",
+        "language": "English",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Family"
+        ],
+        "featured": false,
+        "cast": [
+            "Anthony Gonzalez",
+            "Gael Garc\u00eda Bernal",
+            "Benjamin Bratt"
+        ],
+        "imageUrl": "https://example.com/images/coco.jpg",
+        "imdb": 8.4,
+        "runtime": 105,
+        "description": "Despite his family's generations-old ban on music, young Miguel dreams of becoming a musician and embarks on a journey to the Land of the Dead.",
+        "country": "USA",
+        "id": 6
+    },
+    {
+        "name": "3 Idiots",
+        "language": "Hindi",
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "featured": true,
+        "cast": [
+            "Aamir Khan",
+            "R. Madhavan",
+            "Sharman Joshi"
+        ],
+        "imageUrl": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAlAMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAABgQFAQMHAgj/xAA+EAABAwMDAQUGAggGAgMAAAABAgMEAAUREiExBhNBUWFxFCIygZGhB0IVIyRSscHR4TNDYnKC8MLxZZKy/8QAGwEAAQUBAQAAAAAAAAAAAAAAAAEDBAUGAgf/xAAqEQACAgIABQMCBwAAAAAAAAAAAQIDBBEFEiExURNBYTNxFCIjMlKx0f/aAAwDAQACEQMRAD8A6gKpusprdv6ZnPugkFGhIH7yjgferkVEvEZEy0zI7qEuJcZWNKhnfG33xTZ0UHQkp6fDeW6Fxyy9jsQoHVkAg58P6U18f2rmXRnUkW0RFOXN3soryAQrSSSsDwG5zUG9/i1IW6WbVak9jqwHH3SFL/4jj60T5tbitgtb6nTJlwS0S20Apfee4f1qqccW6rU4oqV4mljpPq1m/amH2RFmJGezKshY8Un+VMg486x3ELsiVjhd0+C4x4VqO4dTNFFFV+tkg3taI8ORMfwW0DSE+JPdWorBQlITulIGokn6eFSJJjohJih5lyQF6nW9Yyg84IzUXu2q4zJSxqIY6XdbZDpStm7G/gKjzJKY4SpWrSMqJSM4SBuakVpdbDj7ORyFJ+oqJw1J5UNj2S/0mYghPsbWjOFJB9c71YxJ7rB0j30j8vfVNLntW60vS5AUUR2/fCeSRtgep2rl0vqPqa/zdMJUhpJV7keIkkgfLc1LxMTKtulKD5dPuM221xgoy6n0DHfbkI1NknxHeK21xTpHq66Wq6NQrqX3WXFdmXXUkFpROACe8ZIGK7JFkpkNBSdlDZSfA1oK7ZRl6dv7v7K9x2uaPY30UUVJGzBooNFAAKyRkEd3nWBXh90MMrcUM6RmuZSUU2+wqW3o4d1+gRFW9sMeysoLqC0O/CyQfmDj/jVTaLUuZCU5JcDaSrLQcQopPmSBsKd+rnYMhoM3NTYCH8gkZGpW2QPHn/65xmpFlRa48AMPRlSuy2bICsBJGPeCd8fKnIyTin5OWtdBWfsUmyXeA9+zJe7RtTbMZwuHSfiOe5PPyrp/jzscb1UolRHH2ewsLrJQhLRddQU5bJOlSTwRkkVbcbbfKs1x7XqQ+xZYH7WFKH4g9Ru2mM3ChnTJkgkuA7tpHh6030g/ihbnHRDnsp1dilSXADuE5BCseH9ag8KhCeVFTH8qUo1NoUrf0/fLp2q7fEkyHNQU64BkpPmfrXR+kpFxZQu03pt5EllAW2t0Y7RGcEAnnScb+YphidWROn4sSAi2SHVKQneM37m/n3816nJudwvL0ufBEaNEyzHynJWFYyoq88cd2K0vE6Y2YstrqupWY0nGxGa1qacdkxEsgk9ukKHkTg1s53qTbXA3cGFKHu6wPrtWSxJ8l8JfJb3R5q2it6u6elm2XZpCEll9vU0dWwWBwfD4R9aU/wALmH4E+5vSYLipMXAbQ2MOHkHSD6c+tdqlFhEdz2haW2wDrUpeAkeJJ4rlJu0+IX7s6mKYqVKYYlxxgON6iUuHfBznmtvXV6c5Ndn1KSU+ZJP2Jl7N2ulqVIFgZjB6SGyH3feSkZOvu3yMfOriJIWwtLiMHYZGdiKVJrsy42qMw1d23m5H+I2hXvLOc5Iyc48RgCmZtAQ2lA3CQB9BVJxufJKtxf5kTcGPMpJjM04h1tK2zlJHNeqqbTIIWWVHY7p9atqs8PJWRSprv7/cj3VuuejBooNFShkBxVXfnghtLWtKCd9SuE9wJ8u/5VaJpcu37RK5+FYxz3f9448ah5k+kK/5NL/R6ld5eEUj3TbV0YdTKSWyMrad3VpUO/bkYPPO1JdyVdulbgl/RlLa9nUjKAfP1Hca7VGQNOkqKsKOk4GeEH61pmQ40hkh8doME6lAE6e8HuUnx8asNa7DAkdN3+Rf8regxWWm9yplspJXjk5J7s0wVAidpEuUq1izx4kcgvQXo6AkOgJGpJ55+L7b81NbWHEJWn4VDIrMcdoamrfZ9CywZ9HE9ePlUq9xocTpVyTMZQ6sp7UBzbB7gPrWqI128plofmUAfSmyXZ4s9xkyWyrskkITq93fGcjx2+WaXgVCcpWv2Ezp61A5pE6hkt21lEVhtwtH3dKR2ifJJPFeoEu9XecmdciENoSWwlDZbC8cbZOQP51r6w6Qu8G5Lm2NpTkY74bXhSD6VNsHtbtoblTytb5WUrUvnyHlVxxGbhiza8ETGSdqTJ9bobPtEtlrfClAHHcOa0DgVYWJQTdGNX5sgfSsdjRUroxfbaLi16g9DBdLVGujQjzmi6wQQpGtSQr1waE2C1ohextQWAwU6eyUnKSPCrJOw2FQp14hQXUsuvFT6uGGklaz/wARW/KAQp/Tkax31EmDaWocZxpSC5G+DUSMZHceRUmmW7vouUBcNsONuP7DtkFJTg53B9KWtK0HS6AFDkDxrMcdp1ONnnoWeDPo4mUKUhQUj4huKY0LDiErTwoA0t5xvV1al6ogB/KcVxwS7Vjr9mdZsPyqRLNFBorS7KwBxSjcbgYSVPoQhx5X+EkqwVLJ2APduRv3U2/lPpSJdwS9G7VZ7ArRn/SrIGoHuxUK3X4upP5H4b9KWvgY7Yy62sOypjkh9TydWlOltJygEJABwPn417lTkxWgoZ1+7gb5USANQyNzlQ8q0ILjRDUUB8qdCwVuYCQVIHJVzsdqhS3HpDIQ6z2DiAhaDqBSSkJWCDk9+kcd9WRHLUOpcaZewVaSFpx3bd2eQUnGeN/GlyxOAtSmAciPKcbT/tB937EV6tV8ZlSFsNJUGEpVpeKSArcEAeOCvGT4DatsJgIkzJCNkyFpWRnO4SE/wAqq4yt4rfholYb/AFS7sKdV2Yz3Z/hToOaSbKdNyaI5wrH0NMaFO3BZQHVNMoA16DhSz4Z7h6b01wLX4d/cXO+oWalJBwSMnuzS9cIZMaUtSQCVFWE8bcfarsMMtgBLSduCdyfmarpclGXG1EBCcJJJ+JStgBVtdBTrlF+6IsHyyTFKtsZwtSGnByhYP3rwtBbWps8pJSflWO+sBHcZrzsvnqUWMVzuMx64foiAQyt1I/aSNWkcqwPHHFTbXZolqaPYhbj693ZDqtTiz5mq25uxINyYlutrKspwU590/wBwaYchSRjfNehRe0mUDF7qCT7IGXlfq+2cDQVjJxVXPLa3EONEELTvg+FS+uNJTAbcUTl4kgHG2DVUlWtsFKQlCRhKQOBVdxWv1MWXldSRiy5bUBqzsytnkeh/jVZVlZf8V3/aKzfDHrKiWWV9JlqaKxzRWxKbQJpE6ieWx7OylaE/rcrBzwPTzxT2mua9alTHUYRnZTBCQrg549RnY7fOo1tHPfXPxsdjPlhJeSwsz7sdLTi56wyCAW3W9QKjpxuQT8WRhP7tSL08HIhRJaJhSkpQpG7bzQUE8A7kHSRnYjvpajTJ769CJ6kBCfcSlWVnONkkAnJ0HjPqOaupNibeeYksJjh1K8vlGQSk75yc5yCNj/7njJEit/s4cLbbQSAhtoEe6NLPG5J8aurccxidWSSDjTjHj9/Mml+6yko0MpUR7iFeOD2bf+nyqZYFrS1208qSGkKbStYwABlWwx/oPhzUTOq9XHlEdply2JjCw4pl9txIOUq2pisclKpa0JWkpcTqQnIyMc1z9zqywsaVKubK+DhvKz9hUK2fiJbLW+wtJkPhClBYS0BqTk7jOMZ22qs4JXZCElNaJGbKMpJpnaFjIP8A3FIM+PJndcLb7YiOytKwhJyeBknwFWfTH4gWfqZS2YCltykJ1KYf2UR4jGc1AviFuS3H13yVan1gaobLaXc42/Kkk5q9IJ6uW8984wCskVqjMl+Q0yP8xQG3hWl9/swwiY4BIKPeLhAUrnGpIJ0nyqRbLjBgSkvy3sJSDpABznjj61j5YFssvl5em+5bq+Kp3vroZrhDXIb1NEtupOnKTgkf+u47VGk3BNsYCrhKU2y0kJUs4RvjYAYySfXFVcrrq2JWQllxxJ5ydO3lVXPvMe4xly7ctDr7PvvMOpOtSOPRW3fWwS0ioJV+nB2RDddQUxCrZ1wpI3HfjirV+Gy1bXVBI1FORj1qgSIt2sS2WVAsuD4fDxqsg9bW+2xBaL1KX7Swnslr7NXHdnz4pq6PPVKPlM7g9STLerSyjHar9BVZDUzNWhEV5t1akFZCFAhKdtyeBzxVrYlB23peCVp7RROFjB2OP5VmuH4F9eRGU46RY5F8JVtRZY0UUVpuhXGE8Uk/iXGQzHj3M6v1ZDSynJx+6R4ckfOnYfCK0XCBHucNyHMb7Rh0YWnOM/PuoQhxGN1BDZKVMqxMSShDxSoKUk47zsDkc4zt308dNyhcYb7Lzqkv4ykNqKBjfHG5O55rnnXjEYXx9uDbE25uP+r7FBJyR+Y+Z2qV0ZfFMyW1LPvo2UPEeNObOS6iO29u8uzLxLbb7BQQ1HKHFK1JSE6lYyOU4xnhWfKrx7qGwlooM0rRwW0tKGfPAAH5R3n4jUG5yolkvybo5bGZ0SagqLazsF4wf61SdRz7LPdZestscgrOe2SV5SfDA7qAE68wnLfJcKMLilauxcH50Z2OO7bFVhfycCmxxImRDDcSCobt5/8AyfWqK/Wk2yckIUVRpDKX2FK50qGcHzGcUATOhZDjPWFqW2ogh73v9uk5r6HmOJukF5iPLVHklBCHWjuk/wDcV8x219ceUh9hSkuNkKCh3V0fprrRQwmUexdGB2n+Wr+lAGX7d1BbUPJfgPqBKkocBBHxEg6s78/aojibuvKlRlrV3kqASnJ8z/aur2a8xpzYEhCDqBBBGoKFLUq2utXB+M4pIaWk9i6kZQTylJ8KAOW3K5OxZRZf1h5PKVdxq06OnFd6TGSVPLfZcC9DujCdOQNQ79s+FSuprazd4wuCAn2mMk9okj/EQP6VU9GuIj9TNOIHwNuFW3+kj+dADRAuTdmuiYjjj4C85D6QD9RsflW3rCxInNNXeDF9oc1BLraCEqUjxyfA1XdRKZuulsgB3PuL76t+jLvIbss5MxsueyL06jwRigCX0q25CCGXmjFTJAQlsjKj5bZ/j3V0NtOhtKAAAkYGKXejpP6Vt6ZT8RKFRnVIYX5Y7v4UyelcM6QUV5PNFIBkfCKzWB8IrNAoj/iR0r+lWP0lBR+1NI0upG3aIHf6j+HpXIm4rsO5qQ3grG48DX0rXM+vOjnmZZvtmbDiEjL8UDjxUny8R9K6TOWVaLgzOtTcGc2XGCQtCwdKkHyP2qtvcC3QuzTCfeLhSFFDhSQoHwI3qIJbTgSEKCSr4UHkH+demXmFEl8IDykgNuKXp0jP3roQjJdcQ8wMEKSpITtvzUv8VUtx5VohgJS41E98D8ucYB+lYcSyi7tyFOodZaw4rstwnAzufGlXqC6u3u7yJ7oI7RXuJJzpQOB9KAJ3T9mk3CG48y0VIUvTr4G3NWKLYpE8wWVBS1Nah3DNMdjdh2npiG064lLoa7RaQfzHfH3pXRfUt3tEwpCz8KsfDjwFAF50lMlxbqiL2jqWlJVqR+7tz9qu570hbL7AcVl5JwecK7q8xpUKW2JDElDZxkEkZFal6H2wyJLKglKQFFeCMHIPrQAsx5a0TAh5BGll1LoB8UK5+1a+mGi7MnvtpyU+6APM/wBq0X99iHLfQy+iQ657qltfCgc4z3nPOKndDrYZiTnZD4bQVJByfAUATGW1IvcIPcKcIIB4yKY4FockTHLcy4QqQ72jyRnS22B8R8yeKWIYldQdRsMWhjX2atWv8qE+KjXarbAagMBCQC6R+scxuo/08qRvQqNsOKzCitRYyNDTSQlIHgP5mt1FFcChRRRQBgfCKzWB8IrNABRRRQAodR9CW+5urlxEpjSVZUpKBhLivQcHzrklyal2mcYk+09g8B7qFZKT5pP5h6V9FVplRY8tvs5TDbyP3XEhWPMZpU9MNHz/ACkTVWpyQ7hDKG1YbQNIyR/3eldprBGlO2a+guoOimLhb5Me3PiIp5tSClSSpBz475rnCfwo6ialKClQ1tJBPatvE6v+OAc11s50LcQe2vIjtsanFrQhGpalDJUBx966Seh7cG+yCzp4JDSd/tmqbpnpq8WfqFtb9rdcb1EF3Gze3xCuiBl0/wCWs926TVHxbKyK7FGnsT8WquUW5nLeqel2bDDTMZkLWkrCNG6ec+dKvtCidwpXkVHH0rrfW3Tt0vcKMxBjlRQ9qUFHAxgjNUsH8J7g88FTZseMx3pQC6sj7Afep3DrLLMdSt7kfIjGNmo9jnM5aiw2pYSEhRwEpwkbf3p96F6BcvFs9ruXtEVtTh0JUkgrTgbgfWuh2HoexWVLZbi+0vNqK0vSffKVHG6RwngcUyevPpUufUaXQr7LZoFjhiNbY6WUE5UR8S1eKj31YUUUChRRRQIFFYNFAAPhFZrA+EVmgAooooAKN+6ijH2oAT7p1q9Cusppu1F22w5TUSTL7cBSXHMYwjG4GR31b9T302Fq3r9nD/tk9qJjXp068+9wc4xxSr13cGJp7RqU4P0Vc47D8BwDs5ClKSQfE4Bz8qsvxNP7L0+f/nYv/lSganuu5Me4TEu2VRtkS4+wOzUSRqCyQArQRxuO+pc/rP2Jq9EwC4u3TGorSEu/463ACNyPd3PnSbdXGxaOqWi4lDi+qEaUFWFEa2+B8q3dQHS51QokBI6hhZJ4Hw0ukJtjOjq+4rt91ULEj9I2l3EyN7YNKUaCvWF6d9gdsVqb62uBscKe5YwiRcpDbEBj2sEO6xkFStPu/SocJQXcPxLcbIUhSUgKScg/qF5rDbNtm/h90xb7i+7EekoZTCko5ZfCcpOe7GKQBt6bu7l5t6n5EJyFIaeWw8ws50rTzg4GQQQQcVa0u9CXmTerGpyfpVKiSXIjrqBhLqkY98eoI+YNMVIKgooooAKKKKACisGigAHwis0UUAFFFFABWDs3nzoooArH+n7PJubV1kW2M5OGCH1IyoEcHzx51KnQYtwSyJrCHwy6l5sL30rTwoeYyaKKAIQ6ZsYuRuf6KimcXO0L5RlWs5OfWt67PbXmpjbsFlaJxCpQUnPakDAJoopV2ALfZLZboS7dBgssRHge0aQnAXqGDnx22rD1ktcy1t2yTAYcgtoGhgp91OOMeFFFIBvt8KLbIjUS3x240dAUUNtDATnmpGe/aiigD0eaKKKACiiigDBooooA/9k=",
+        "imdb": 8.4,
+        "runtime": 170,
+        "description": "Two friends embark on a journey to find their long-lost companion who inspired them to think differently in the competitive world of education.",
+        "country": "India",
+        "id": 7
+    },
+    {
+        "name": "The Godfather",
+        "language": "English",
+        "genre": [
+            "Crime",
+            "Drama"
+        ],
+        "featured": true,
+        "cast": [
+            "Marlon Brando",
+            "Al Pacino",
+            "James Caan"
+        ],
+        "imageUrl": "https://m.media-amazon.com/images/I/61k7Mx2IjzL.jpg",
+        "imdb": 9.2,
+        "runtime": 175,
+        "description": "The patriarch of an organized crime dynasty in New York City transfers control of his empire to his reluctant son.",
+        "country": "USA",
+        "id": 8
+    },
+    {
+        "name": "Your Name",
+        "language": "Japanese",
+        "genre": [
+            "Animation",
+            "Drama",
+            "Fantasy"
+        ],
+        "featured": false,
+        "cast": [
+            "Ryunosuke Kamiki",
+            "Mone Kamishiraishi"
+        ],
+        "imageUrl": "https://rukminim2.flixcart.com/image/850/1000/xif0q/book/1/f/p/your-name-the-official-visual-guide-original-imahy5knsetkjzxe.jpeg?q=90&crop=false",
+        "imdb": 8.4,
+        "runtime": 106,
+        "description": "Two teenagers mysteriously swap bodies and must find a way to meet and change their destinies before disaster strikes.",
+        "country": "Japan",
+        "id": 9
+    },
+    {
+        "name": "Gladiator",
+        "language": "English",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Drama"
+        ],
+        "featured": true,
+        "cast": [
+            "Russell Crowe",
+            "Joaquin Phoenix",
+            "Connie Nielsen"
+        ],
+        "imageUrl": "https://rukminim2.flixcart.com/image/850/1000/kyvvtzk0/poster/d/x/8/medium-gladiator-matte-finish-poster-urbanprint6311-original-imagbygdgnhbdj8z.jpeg?q=90&crop=false",
+        "imdb": 8.5,
+        "runtime": 155,
+        "description": "A betrayed Roman general fights for his freedom and honor in the gladiatorial arena while seeking vengeance against the corrupt emperor.",
+        "country": "USA",
+        "id": 10
+    },
+    {
+        "name": "Interstellar",
+        "language": "English",
+        "genre": ["Sci-Fi", "Adventure", "Drama"],
+        "featured": true,
+        "cast": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
+        "imageUrl": "https://example.com/images/interstellar.jpg",
+        "imdb": 8.6,
+        "runtime": 169,
+        "description": "A team of explorers travels through a wormhole in space in an attempt to ensure humanity's survival.",
+        "country": "USA",
+        "id": 11
+    },
+    {
+        "name": "The Grand Budapest Hotel",
+        "language": "English",
+        "genre": ["Comedy", "Adventure", "Drama"],
+        "featured": false,
+        "cast": ["Ralph Fiennes", "Tony Revolori", "Saoirse Ronan"],
+        "imageUrl": "https://example.com/images/grand-budapest.jpg",
+        "imdb": 8.1,
+        "runtime": 99,
+        "description": "A concierge at a famous European hotel becomes embroiled in a murder mystery after inheriting a priceless painting.",
+        "country": "USA",
+        "id": 12
+    },
+    {
+        "name": "Pulp Fiction",
+        "language": "English",
+        "genre": ["Crime", "Drama"],
+        "featured": true,
+        "cast": ["John Travolta", "Uma Thurman", "Samuel L. Jackson"],
+        "imageUrl": "https://example.com/images/pulp-fiction.jpg",
+        "imdb": 8.9,
+        "runtime": 154,
+        "description": "The lives of two mob hitmen, a boxer, a gangster's wife, and a pair of diner bandits intertwine in a series of incidents.",
+        "country": "USA",
+        "id": 13
+    },
+    {
+        "name": "Amélie",
+        "language": "French",
+        "genre": ["Comedy", "Romance"],
+        "featured": false,
+        "cast": ["Audrey Tautou", "Mathieu Kassovitz", "Rufus"],
+        "imageUrl": "https://example.com/images/amelie.jpg",
+        "imdb": 8.3,
+        "runtime": 122,
+        "description": "Amélie, an innocent and naive girl in Paris, sets out on a quest to spread happiness to those around her.",
+        "country": "France",
+        "id": 14
+    },
+    {
+        "name": "Schindler's List",
+        "language": "English",
+        "genre": ["Biography", "Drama", "History"],
+        "featured": true,
+        "cast": ["Liam Neeson", "Ralph Fiennes", "Ben Kingsley"],
+        "imageUrl": "https://example.com/images/schindlers-list.jpg",
+        "imdb": 9.0,
+        "runtime": 195,
+        "description": "In German-occupied Poland during World War II, a businessman saves the lives of over a thousand Jewish refugees.",
+        "country": "USA",
+        "id": 15
+    },
+    {
+        "name": "The Lion King",
+        "language": "English",
+        "genre": ["Animation", "Adventure", "Drama"],
+        "featured": false,
+        "cast": ["Matthew Broderick", "James Earl Jones", "Jeremy Irons"],
+        "imageUrl": "https://example.com/images/lion-king.jpg",
+        "imdb": 8.5,
+        "runtime": 88,
+        "description": "A lion cub prince flees his kingdom only to learn the true meaning of responsibility and bravery.",
+        "country": "USA",
+        "id": 16
+    },
+    {
+        "name": "The Prestige",
+        "language": "English",
+        "genre": ["Drama", "Mystery", "Sci-Fi"],
+        "featured": true,
+        "cast": ["Christian Bale", "Hugh Jackman", "Scarlett Johansson"],
+        "imageUrl": "https://example.com/images/prestige.jpg",
+        "imdb": 8.5,
+        "runtime": 130,
+        "description": "Two magicians engage in a bitter rivalry to create the ultimate stage illusion.",
+        "country": "USA",
+        "id": 17
+    },
+    {
+        "name": "A Separation",
+        "language": "Persian",
+        "genre": ["Drama"],
+        "featured": false,
+        "cast": ["Leila Hatami", "Peyman Maadi", "Sareh Bayat"],
+        "imageUrl": "https://example.com/images/separation.jpg",
+        "imdb": 8.3,
+        "runtime": 123,
+        "description": "A married couple faces a complex decision when one desires to leave Iran and the other wants to stay and care for a parent.",
+        "country": "Iran",
+        "id": 18
+    },
+    {
+        "name": "Whiplash",
+        "language": "English",
+        "genre": ["Drama", "Music"],
+        "featured": true,
+        "cast": ["Miles Teller", "J.K. Simmons", "Paul Reiser"],
+        "imageUrl": "https://example.com/images/whiplash.jpg",
+        "imdb": 8.5,
+        "runtime": 106,
+        "description": "A young drummer's pursuit of perfection in the world of jazz music leads to a tense relationship with his mentor.",
+        "country": "USA",
+        "id": 19
+    },
+    {
+        "name": "Pan's Labyrinth",
+        "language": "Spanish",
+        "genre": ["Drama", "Fantasy", "War"],
+        "featured": false,
+        "cast": ["Ivana Baquero", "Sergi López", "Maribel Verdú"],
+        "imageUrl": "https://example.com/images/pans-labyrinth.jpg",
+        "imdb": 8.2,
+        "runtime": 118,
+        "description": "A young girl in post-Civil War Spain discovers a magical labyrinth and faces dark forces while seeking refuge from her cruel stepfather.",
+        "country": "Spain",
+        "id": 20
+    },
+    {
+        "name": "City of God",
+        "language": "Portuguese",
+        "genre": ["Crime", "Drama"],
+        "featured": true,
+        "cast": ["Alexandre Rodrigues", "Leandro Firmino", "Phellipe Haagensen"],
+        "imageUrl": "https://example.com/images/city-of-god.jpg",
+        "imdb": 8.6,
+        "runtime": 130,
+        "description": "In the slums of Rio de Janeiro, two boys take different paths as one becomes a photographer and the other a drug dealer.",
+        "country": "Brazil",
+        "id": 21
+    },
+    {
+        "name": "Oldboy",
+        "language": "Korean",
+        "genre": ["Action", "Drama", "Mystery"],
+        "featured": true,
+        "cast": ["Choi Min-sik", "Yoo Ji-tae", "Kang Hye-jung"],
+        "imageUrl": "https://example.com/images/oldboy.jpg",
+        "imdb": 8.4,
+        "runtime": 120,
+        "description": "A man is imprisoned for 15 years without explanation and is suddenly released, seeking vengeance and uncovering a dark mystery.",
+        "country": "South Korea",
+        "id": 22
+    },
+    {
+        "name": "The Intouchables",
+        "language": "French",
+        "genre": ["Biography", "Comedy", "Drama"],
+        "featured": false,
+        "cast": ["François Cluzet", "Omar Sy", "Anne Le Ny"],
+        "imageUrl": "https://example.com/images/intouchables.jpg",
+        "imdb": 8.5,
+        "runtime": 112,
+        "description": "An aristocrat becomes a quadriplegic from a paragliding accident and hires a young man from the projects to be his caregiver.",
+        "country": "France",
+        "id": 23
+    },
+    {
+        "name": "The Lives of Others",
+        "language": "German",
+        "genre": ["Drama", "Thriller"],
+        "featured": true,
+        "cast": ["Ulrich Mühe", "Martina Gedeck", "Sebastian Koch"],
+        "imageUrl": "https://example.com/images/lives-of-others.jpg",
+        "imdb": 8.4,
+        "runtime": 137,
+        "description": "An East German officer becomes emotionally involved while spying on a writer and his lover in the 1980s.",
+        "country": "Germany",
+        "id": 24
+    },
+    {
+        "name": "Life is Beautiful",
+        "language": "Italian",
+        "genre": ["Comedy", "Drama", "Romance"],
+        "featured": false,
+        "cast": ["Roberto Benigni", "Nicoletta Braschi", "Giorgio Cantarini"],
+        "imageUrl": "https://example.com/images/life-is-beautiful.jpg",
+        "imdb": 8.6,
+        "runtime": 116,
+        "description": "A father uses his wit and humor to shield his son from the horrors of a Nazi concentration camp during World War II.",
+        "country": "Italy",
+        "id": 25
+    },
+    {
+        "name": "Rashomon",
+        "language": "Japanese",
+        "genre": ["Crime", "Drama", "Mystery"],
+        "featured": true,
+        "cast": ["Toshiro Mifune", "Machiko Kyo", "Masayuki Mori"],
+        "imageUrl": "https://example.com/images/rashomon.jpg",
+        "imdb": 8.2,
+        "runtime": 88,
+        "description": "A murder and rape are recounted from multiple perspectives, revealing the complexities of truth and human nature.",
+        "country": "Japan",
+        "id": 26
+    },
+    {
+        "name": "The Hunt",
+        "language": "Danish",
+        "genre": ["Drama", "Thriller"],
+        "featured": false,
+        "cast": ["Mads Mikkelsen", "Thomas Bo Larsen", "Annika Wedderkopp"],
+        "imageUrl": "https://example.com/images/hunt.jpg",
+        "imdb": 8.3,
+        "runtime": 115,
+        "description": "A kindergarten teacher's life unravels when a simple lie spirals out of control, causing his community to turn against him.",
+        "country": "Denmark",
+        "id": 27
+    },
+    {
+        "name": "Slumdog Millionaire",
+        "language": "English",
+        "genre": ["Drama", "Romance"],
+        "featured": true,
+        "cast": ["Dev Patel", "Freida Pinto", "Anil Kapoor"],
+        "imageUrl": "https://example.com/images/slumdog-millionaire.jpg",
+        "imdb": 8.0,
+        "runtime": 120,
+        "description": "A teenager from the slums of Mumbai becomes a contestant on a game show, reliving his harsh life experiences with each question.",
+        "country": "India",
+        "id": 28
+    },
+    {
+        "name": "Portrait of a Lady on Fire",
+        "language": "French",
+        "genre": ["Drama", "Romance"],
+        "featured": false,
+        "cast": ["Noémie Merlant", "Adèle Haenel", "Valeria Golino"],
+        "imageUrl": "https://example.com/images/portrait-lady-fire.jpg",
+        "imdb": 8.1,
+        "runtime": 120,
+        "description": "On an isolated island in 18th-century France, an artist falls in love with the woman she is commissioned to paint.",
+        "country": "France",
+        "id": 29
+    },
+    {
+        "name": "The Handmaiden",
+        "language": "Korean",
+        "genre": ["Drama", "Mystery", "Romance"],
+        "featured": true,
+        "cast": ["Kim Min-hee", "Kim Tae-ri", "Ha Jung-woo"],
+        "imageUrl": "https://example.com/images/handmaiden.jpg",
+        "imdb": 8.1,
+        "runtime": 145,
+        "description": "A Korean con man hires a handmaiden to help him seduce a Japanese heiress, but things take unexpected turns.",
+        "country": "South Korea",
+        "id": 30
+    }
+]
